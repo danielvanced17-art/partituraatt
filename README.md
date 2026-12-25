@@ -11,7 +11,7 @@ Precisa de Android 8 ou mais novo. O app pode errar notas: confira os compassos 
 
 ## Internet
 
-Só é usada para buscar partituras pelo nome (Wikimedia, Mutopia e IMSLP) e para ver se há versão nova. A foto não sai do aparelho.
+Só é usada no Navegador do app, quando você abre um site, e para ver se há versão nova. A foto não sai do aparelho.
 
 ## Créditos
 
